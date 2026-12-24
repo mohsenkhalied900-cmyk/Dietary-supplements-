@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141413">
+<title>My Brand — Style Guide</title>
+<style>
+:root{--dark:#141413;--light:#faf9f5;--mid:#b0aea5;--lightgray:#e8e6dc;--orange:#d97757;--blue:#6a9bcc;--green:#788c5d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{margin:0;background:var(--light);color:var(--dark);font-family:Georgia,'Lora',serif}
+nav{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(250,249,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--lightgray);font:600 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+nav a{color:var(--dark);text-decoration:none}nav .links{display:flex;gap:16px}nav .links a{color:#777}
+.slide{min-height:100vh;padding:110px 9vw 64px;position:relative;display:flex;align-items:center;scroll-snap-align:start;border-bottom:1px solid var(--lightgray)}
+.content{width:min(100%,980px);margin:auto}.slide-number{position:absolute;top:100px;right:9vw;color:var(--orange);font:700 13px Arial,sans-serif;letter-spacing:.12em}.slide-number span{color:var(--mid)}
+h1,h2,h3,.item strong{font-family:Arial,'Poppins',sans-serif}h2{font-size:clamp(32px,5vw,56px);line-height:1.05;letter-spacing:-.04em;margin:0 0 38px}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.item{background:white;border:1px solid var(--lightgray);border-radius:14px;padding:22px;line-height:1.65;white-space:normal}
+.item:first-child{font-family:Arial,sans-serif;font-weight:700}
+.slide:first-of-type{background:var(--dark);color:var(--light);text-align:center}
+.slide:first-of-type .content{max-width:900px}
+.slide:first-of-type h2{font-size:clamp(48px,9vw,100px);margin-bottom:14px}
+.slide:first-of-type .items{display:block}
+.slide:first-of-type .item{background:transparent;border:0;padding:8px;color:var(--mid)}
+.slide:first-of-type .item:nth-child(2){font-size:clamp(20px,3vw,30px);color:var(--light)}
+.slide:first-of-type footer{color:var(--mid)}
+.slide:nth-of-type(3) .items{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.slide:nth-of-type(3) .item{border-top:10px solid var(--orange)}
+.slide:nth-of-type(3) .item:nth-child(1){border-top-color:var(--dark)}
+.slide:nth-of-type(3) .item:nth-child(2){border-top-color:var(--lightgray)}
+.slide:nth-of-type(3) .item:nth-child(3){border-top-color:var(--mid)}
+.slide:nth-of-type(3) .item:nth-child(4){border-top-color:var(--lightgray)}
+.slide:nth-of-type(3) .item:nth-child(5){border-top-color:var(--orange)}
+.slide:nth-of-type(3) .item:nth-child(6){border-top-color:var(--blue)}
+.slide:nth-of-type(3) .item:nth-child(7){border-top-color:var(--green)}
+footer{position:absolute;bottom:22px;left:9vw;color:var(--mid);font:11px Arial,sans-serif;letter-spacing:.04em}
+@media(max-width:600px){nav{padding:12px 5vw}.links{gap:9px!important}.links a{font-size:10px}.slide{padding:100px 6vw 60px}.slide-number{right:6vw;top:82px}.items{grid-template-columns:1fr}footer{left:6vw}}
+</style>
+</head>
+<body>
+<nav><a href="#slide-1">MY BRAND</a><div class="links"><a href="#slide-3">Colors</a><a href="#slide-5">Type</a><a href="#slide-8">Rules</a></div></nav>
+
+    <section class="slide" id="slide-1">
+      <div class="slide-number">01 <span>/ 11</span></div>
+      <div class="content">
+        <h2>MY BRAND</h2>
+        <div class="items"><div class="item">Style Guide</div>
+<div class="item">Anthropic-inspired visual system  ·  Colors, Typography &amp; Application</div>
+<div class="item">Version 1.0</div></div>
+      </div>
+      <footer>My Brand Style Guide · 1 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-2">
+      <div class="slide-number">02 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Overview</h2>
+        <div class="items"><div class="item">01</div>
+<div class="item">Color Palette</div>
+<div class="item">Primary, secondary &amp; accent colors with exact hex values</div>
+<div class="item">02</div>
+<div class="item">Typography</div>
+<div class="item">Heading and body font pairings with hierarchy rules</div>
+<div class="item">03</div>
+<div class="item">Application</div>
+<div class="item">How to use colors and type across documents &amp; slides</div>
+<div class="item">04</div>
+<div class="item">Do’s &amp; Don’ts</div>
+<div class="item">Clear rules to keep the brand consistent</div>
+<div class="item">My Brand Style Guide  ·  2 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 2 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-3">
+      <div class="slide-number">03 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Color Palette</h2>
+        <div class="items"><div class="item">Dark</div>
+<div class="item">#141413</div>
+<div class="item">Primary text Dark backgrounds</div>
+<div class="item">Light</div>
+<div class="item">#faf9f5</div>
+<div class="item">Light backgrounds Text on dark</div>
+<div class="item">Mid Gray</div>
+<div class="item">#b0aea5</div>
+<div class="item">Secondary text Subtle elements</div>
+<div class="item">Light Gray</div>
+<div class="item">#e8e6dc</div>
+<div class="item">Cards &amp; dividers Subtle backgrounds</div>
+<div class="item">Orange</div>
+<div class="item">#d97757</div>
+<div class="item">Primary accent CTAs &amp; highlights</div>
+<div class="item">Blue</div>
+<div class="item">#6a9bcc</div>
+<div class="item">Secondary accent</div>
+<div class="item">Green</div>
+<div class="item">#788c5d</div>
+<div class="item">Tertiary accent</div>
+<div class="item">My Brand Style Guide  ·  3 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 3 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-4">
+      <div class="slide-number">04 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Color Usage Rules</h2>
+        <div class="items"><div class="item">Text Colors</div>
+<div class="item">Primary text</div>
+<div class="item">Dark (#141413) on Light</div>
+<div class="item">On dark backgrounds</div>
+<div class="item">Light (#faf9f5)</div>
+<div class="item">Secondary text</div>
+<div class="item">Mid Gray (#b0aea5)</div>
+<div class="item">Captions / labels</div>
+<div class="item">Mid Gray or Light Gray</div>
+<div class="item">Accent Colors</div>
+<div class="item">Orange</div>
+<div class="item">Primary CTAs, key highlights, active states</div>
+<div class="item">Blue</div>
+<div class="item">Secondary actions, links, info states</div>
+<div class="item">Green</div>
+<div class="item">Success, tertiary accents, positive states</div>
+<div class="item">My Brand Style Guide  ·  4 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 4 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-5">
+      <div class="slide-number">05 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Typography</h2>
+        <div class="items"><div class="item">HEADINGS</div>
+<div class="item">Poppins</div>
+<div class="item">Fallback: Arial</div>
+<div class="item">Use for titles and section headers 24pt and larger Keep hierarchy clear and consistent</div>
+<div class="item">BODY TEXT</div>
+<div class="item">Lora</div>
+<div class="item">Fallback: Georgia</div>
+<div class="item">Use for paragraphs, descriptions and longer reading content. Aim for comfortable line length and generous line spacing.</div>
+<div class="item">My Brand Style Guide  ·  5 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 5 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-6">
+      <div class="slide-number">06 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Type Scale</h2>
+        <div class="items"><div class="item">40pt</div>
+<div class="item">Display / Hero</div>
+<div class="item">The quick brown fox</div>
+<div class="item">28pt</div>
+<div class="item">Section Title</div>
+<div class="item">The quick brown fox jumps</div>
+<div class="item">20pt</div>
+<div class="item">Subsection</div>
+<div class="item">The quick brown fox jumps over</div>
+<div class="item">16pt</div>
+<div class="item">Body Large</div>
+<div class="item">The quick brown fox jumps over the lazy dog</div>
+<div class="item">14pt</div>
+<div class="item">Body</div>
+<div class="item">The quick brown fox jumps over the lazy dog and runs away</div>
+<div class="item">12pt</div>
+<div class="item">Caption</div>
+<div class="item">Supporting text, labels, and metadata</div>
+<div class="item">My Brand Style Guide  ·  6 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 6 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-7">
+      <div class="slide-number">07 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Application Examples</h2>
+        <div class="items"><div class="item">Primary Button</div>
+<div class="item">Get Started</div>
+<div class="item">Use Orange for primary actions. Keep text Light and bold.</div>
+<div class="item">Content Card</div>
+<div class="item">Card Title</div>
+<div class="item">Supporting description goes here using body text.</div>
+<div class="item">Light Gray backgrounds help separate content cleanly.</div>
+<div class="item">Dark Section</div>
+<div class="item">When using dark backgrounds, switch primary text to Light and use Orange sparingly for emphasis.</div>
+<div class="item">Learn more</div>
+<div class="item">My Brand Style Guide  ·  7 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 7 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-8">
+      <div class="slide-number">08 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Do’s</h2>
+        <div class="items"><div class="item">✓</div>
+<div class="item">Use Dark text on Light backgrounds for maximum readability</div>
+<div class="item">✓</div>
+<div class="item">Reserve Orange for primary calls-to-action and key highlights</div>
+<div class="item">✓</div>
+<div class="item">Maintain clear typographic hierarchy (size + weight)</div>
+<div class="item">✓</div>
+<div class="item">Leave generous whitespace — the brand feels calm and confident</div>
+<div class="item">✓</div>
+<div class="item">Cycle accent colors (Orange → Blue → Green) for non-text shapes</div>
+<div class="item">✓</div>
+<div class="item">Keep alignment consistent across all elements</div>
+<div class="item">My Brand Style Guide  ·  8 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 8 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-9">
+      <div class="slide-number">09 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Don’ts</h2>
+        <div class="items"><div class="item">✕</div>
+<div class="item">Don’t use low-contrast combinations (Mid Gray on Light Gray)</div>
+<div class="item">✕</div>
+<div class="item">Don’t mix multiple accent colors in a single small component</div>
+<div class="item">✕</div>
+<div class="item">Don’t stretch or distort the type hierarchy</div>
+<div class="item">✕</div>
+<div class="item">Don’t overcrowd slides or documents — protect the whitespace</div>
+<div class="item">✕</div>
+<div class="item">Don’t use Orange for large background areas</div>
+<div class="item">✕</div>
+<div class="item">Don’t ignore the fallback fonts when the primary ones are unavailable</div>
+<div class="item">My Brand Style Guide  ·  9 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 9 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-10">
+      <div class="slide-number">10 <span>/ 11</span></div>
+      <div class="content">
+        <h2>Quick Reference</h2>
+        <div class="items"><div class="item">Dark</div>
+<div class="item">Light</div>
+<div class="item">Mid Gray</div>
+<div class="item">Light Gray</div>
+<div class="item">Orange</div>
+<div class="item">Blue</div>
+<div class="item">Green</div>
+<div class="item">Fonts</div>
+<div class="item">Headings → Poppins / Arial Body → Lora / Georgia</div>
+<div class="item">Core Principle</div>
+<div class="item">Calm, confident, and highly readable. Prioritize contrast and whitespace.</div>
+<div class="item">My Brand Style Guide  ·  10 / 11</div></div>
+      </div>
+      <footer>My Brand Style Guide · 10 / 11</footer>
+    </section>
+
+    <section class="slide" id="slide-11">
+      <div class="slide-number">11 <span>/ 11</span></div>
+      <div class="content">
+        <h2>That’s the system.</h2>
+        <div class="items"><div class="item">Use it consistently and the brand will feel intentional, calm, and professional every time.</div>
+<div class="item">My Brand Style Guide  ·  v1.0</div></div>
+      </div>
+      <footer>My Brand Style Guide · 11 / 11</footer>
+    </section>
+</body></html>
